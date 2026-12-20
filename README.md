@@ -31,7 +31,7 @@ Designed with operational visibility and governance in mind for platform adminis
 - 🧾 **Audit & Usage Tracking:** Track query volume, token usage, and document change history for cost control and compliance auditing.
 
 ---
-
+ b
 ## 🏗️ Architecture Overview
 
 ```text
